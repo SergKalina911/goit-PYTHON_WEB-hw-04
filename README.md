@@ -7,6 +7,7 @@ Homework 04 in GoIT learning. Python_Web Modul 4
 ## Структура проекту
 
 project/
+
 ├── main.py
 ├── index.html
 ├── message.html
@@ -98,7 +99,7 @@ docker run -p 3000:3000 -p 5000:5000 -v ${PWD}/storage:/app/storage simple-web-a
 • -p 3000:3000 → проброс порту HTTP сервера
 • -p 5000:5000 → проброс порту UDP сокета
 • -v ${PWD}/storage:/app/storage simple-web-app → монтування локальної папки для збереження даних
-поза контейнером
+поза контейнером (для Windows)
 
 ## Зупинка контейнера
 
